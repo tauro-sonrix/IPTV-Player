@@ -54,7 +54,7 @@ Der Installer ist nicht signiert, deshalb kann Windows eine SmartScreen-Warnung 
 
 ## Fehler und Fragen
 
-Erstelle ein [Issue](../../issues), schreib an [@tauro_sonrix](https://t.me/tauro_sonrix) auf Telegram oder per E-Mail an tauro.sonrix@gmail.com. Poste nie deinen Listen-Link, denn er enthält deine Zugangsdaten.
+Erstelle ein [Issue](../../issues) oder schreib eine E-Mail an tauro.sonrix@gmail.com. Poste nie deinen Listen-Link, denn er enthält deine Zugangsdaten.
 
 ## Enthaltene Software
 

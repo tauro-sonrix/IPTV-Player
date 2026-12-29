@@ -60,7 +60,7 @@ Found a wrong translation? Please open an issue.
 
 ## Bugs and questions
 
-Open an [issue](../../issues), write to [@tauro_sonrix](https://t.me/tauro_sonrix) on Telegram or send an email to tauro.sonrix@gmail.com. Never post your playlist link, because it contains your login details.
+Open an [issue](../../issues) or send an email to tauro.sonrix@gmail.com. Never post your playlist link, because it contains your login details.
 
 ## Included software
 
